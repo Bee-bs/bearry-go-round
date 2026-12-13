@@ -1,3 +1,5 @@
 # bearry-go-round
-Interactive Carousel 🎠
+Interactive 3D/2D Carousel 🎠
 created by Bhornlumpar Sammasit (Bee)
+
+##Project Overview
