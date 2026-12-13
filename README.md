@@ -10,11 +10,14 @@ For this project, I want to create a colorful carousel card. Instead of using ho
 [Click here to see my carousel 🎠 ](https://editor.p5js.org/Bee-bs/sketches/06YVJ3WkV)
 
 ## 03 - Inspiration
+As the holiday season approaches, I feel that the carousel is one of the iconic symbols of holidays and carnivals, bringing a sense of joy, nostalgia, and playfulness. I wanted to create something memorable that not only captures the festive atmosphere but also reflects my artistic identity and personal style. The carousel begins as a silent, lonely world, motionless at first. But once the viewer interacts with it, it gradually comes to life.<br>
+
+“The carousel only comes alive through human interaction.”
 
 ## 04 - Concept Development
 
 ### Initial Sketch
-![inspiration](Inspiration.png)
+<img src="Inspiration.png" width="300">
 
 ### Color Palette
 
