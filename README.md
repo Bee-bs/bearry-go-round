@@ -1,2 +1,3 @@
 # bearry-go-round
-Interactive Carousel
+Interactive Carousel 🎠
+created by Bhornlumpar Sammasit (Bee)
