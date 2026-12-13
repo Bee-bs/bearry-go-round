@@ -38,6 +38,6 @@ As the holiday season approaches, I feel that the carousel is one of the iconic 
 ## 07 - Technical Challenges
 
 ## 08 - Final Outcome
-<img src="example%20project.gif" width="400">
+<img src="example_project.gif" width="400">
 
 ## 09 - References and Credits
