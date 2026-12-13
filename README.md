@@ -40,7 +40,8 @@ I felt overwhelmed by my first draft because there was too much movement happeni
 
 
 ## 05 - 3D Modeling
-
+<img src="Screenshot%202569-12-13%20at%2009.12.55.png" width="500">
+I designed and modeled the carousel in Blender, while the remaining objects, such as the bear and frog were created directly in p5.js using 3D primitives and custom functions. This approach allowed me to combine 3D modeling with creative coding within a single interactive artwork.
 
 ## 06 - Libraries 
 ### p5.wrap
