@@ -1,10 +1,11 @@
 # Bearry-go-round 🐻🎠✨
-Interactive 3D/2D Carousel <br>
+Interactive 3D Carousel Card <br>
 Created by Bhornlumpar Sammasit (Bee)<br>
-This project was a part of Creative Coding Final Project
+This project was a part of MEDP234 Creative Code | CUNY Hunter College
 
 ## 01 - Project Overview
-For this project, I want to create a colorful carousel card. Instead of using horses or people riding and moving inside the carousel like in general, I plan to use bear images with distorted shapes created using the p5.warp function. I think this will make the project more unique and visually interesting.
+For this project, I want to create a colorful carousel card. Instead of using horses or people riding and moving inside the carousel like in general, I plan to use bear images with distorted shapes created using the p5.warp function. I think this will make the project more unique and visually interesting. <br>
+📋 [Proposal](https://miro.com/app/board/uXjVEIB9cls=/?share_link_id=285724255622)
 
 ## 02 - Live Demo
 [Click here to see my carousel 🎠 ](https://editor.p5js.org/Bee-bs/sketches/06YVJ3WkV)
@@ -17,7 +18,14 @@ As the holiday season approaches, I feel that the carousel is one of the iconic 
 ## 04 - Concept Development
 
 ### Initial Sketch
-<img src="Inspiration.png" width="300"> <img src="Inspiration_2.png" width="300">
+<img src="Inspiration.png" width="300"> 
+1st Draft: <br>
+I want play around with the colorful color pallet with the background that feel like a ball pit or ball house, with lots of balls moving left to right and up and down. create more natural movement and physics. <br>
+
+________________________
+<img src="Inspiration_2.png" width="300"> 
+2nd Draft: <br>
+I felt overwhelmed by my first draft because there was too much movement happening all around the carousel. Therefore, I tried to minimize the number of visual elements and create more negative space to make the overall composition feel more balanced and easier on the eyes.
 
 ### Color Palette
 
