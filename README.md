@@ -17,7 +17,7 @@ As the holiday season approaches, I feel that the carousel is one of the iconic 
 ## 04 - Concept Development
 
 ### Initial Sketch
-<img src="Inspiration.png" width="300">
+<img src="Inspiration.png" width="300"> <img src="Inspiration_2.png" width="300">
 
 ### Color Palette
 
@@ -38,5 +38,6 @@ As the holiday season approaches, I feel that the carousel is one of the iconic 
 ## 07 - Technical Challenges
 
 ## 08 - Final Outcome
+<img src="example%20project.gif" width="400">
 
 ## 09 - References and Credits
