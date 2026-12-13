@@ -1,5 +1,5 @@
-# Bearry-go-round
-Interactive 3D/2D Carousel 🎠<br>
+# Bearry-go-round 🐻🎠✨
+Interactive 3D/2D Carousel <br>
 Created by Bhornlumpar Sammasit (Bee)<br>
 This project was a part of Creative Coding Final Project
 
