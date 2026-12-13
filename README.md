@@ -23,11 +23,11 @@ As the holiday season approaches, I feel that the carousel is one of the iconic 
 
 | Color | HEX Code |
 |---|---|
-| Sky Blue | #83D5F3 |
-| Dark Pink | #F26A8D |
-| Light Pink | #F49CBB |
+| Sky Blue | #83D5F3FF|
+| Dark Pink | #F26A8DFF |
+| Light Pink | #F49CBBFF |
 | Yellow | #FFC857 |
-| Cream | #FFF3B0 |
+| Yellow Cream | #FFF3B0 |
 | Green | #5C8001 |
 
 
