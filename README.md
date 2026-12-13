@@ -42,6 +42,60 @@ I felt overwhelmed by my first draft because there was too much movement happeni
 ## 05 - 3D Modeling
 
 ## 06 - Libraries 
+### p5.wrap
+
+I used this function to create a unique shape for the bear. I used the distortion effect to give the bear a soft, jelly-like appearance.
+
+```javascript
+//Create warp effect - p5.wrap
+  distort = createWarp(({ glsl, millis, position }) => {
+    let time = millis.div(1000);
+
+    return glsl.vec3(
+      time.add(position.y().mult(5)).sin().mult(0.05),
+      time.add(position.x().mult(4)).sin().mult(0.15),
+      time.add(position.z().mult(5)).sin().mult(0.05)
+    );
+```
+
+###
+```javascript
+async function setup() {
+  carousel = await loadModel("assets/carousel_base-1.obj", true);
+  carouselCircleTop = await loadModel("assets/carousal-circle-up.obj", true);
+  carouselCircleDown = await loadModel("assets/carousal-circle-down.obj", true);
+  carouselTopBase = await loadModel("assets/carousal-top-base.obj", true);
+  carouselTop = await loadModel("assets/carousal-circle-top.obj", true);
+  song = await loadSound("assets/happy-background-music.mp3", true);
+  coin = await loadModel("assets/CROWN_COIN.obj", true)
+  crown = await loadModel("assets/crown_small.obj", true)
+```
+
+###
+```javascript
+function drawEyes(x, y) {
+  let mX = mouseX - width / 2;
+  let mY = mouseY - height / 2;
+
+  let eyeAngle = atan2(mY - y, mX - x);
+  push();
+  translate(x, y, 0);
+
+  //white eye
+  fill(255);
+  ellipsoid(90, 50, 50);
+
+  //blackpupil
+  rotateZ(eyeAngle);
+  translate(25, sin(frameCount * 0.1) * 5, 20);
+  fill(0);
+  sphere(40);
+  pop();
+}
+```
+
+
+
 
 ## 07 - Technical Challenges
 
@@ -49,3 +103,10 @@ I felt overwhelmed by my first draft because there was too much movement happeni
 <img src="example_project.gif" width="400"> <img src="example_project_2.gif" width="400">
 
 ## 09 - References and Credits
+p5.wrap Library - https://github.com/davepagurek/p5.warp <br>
+Atans - https://p5js.org/reference/p5/atan2/ <br>
+Conditionals (If, Else If, Else) - Creative Coding with p5.js - https://youtu.be/btVdEgjooGE?si=wpAkw7b6y-Nvyn_A <br>
+filter() - https://p5js.org/reference/p5.Image/filter/ <br>
+Camera and Perspective - WebGL and p5.js Tutorial https://youtu.be/BW3D9WwalQE?si=I3dXZTxQ-8y0qyAq
+
+
