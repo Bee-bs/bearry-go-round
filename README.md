@@ -18,12 +18,12 @@ As the holiday season approaches, I feel that the carousel is one of the iconic 
 ## 04 - Concept Development
 
 ### Initial Sketch
-<img src="Inspiration.png" width="300"> 
+<img src="images/inspiration.png" width="300"> 
 1st Draft: <br>
 I want play around with the colorful color pallet with the background that feel like a ball pit or ball house, with lots of balls moving left to right and up and down. create more natural movement and physics. <br>
 
 ________________________
-<img src="Inspiration_2.png" width="300"> 
+<img src="images/inspiration_2.png" width="300"> 
 2nd Draft: <br>
 I felt overwhelmed by my first draft because there was too much movement happening all around the carousel. Therefore, I tried to change the idea to The Frog Prince, then minimize the number of visual elements and create more negative space to make the overall composition feel more balanced and easier on the eyes. I also added a music player bar at the bottom center of the canvas, allowing the audience to drag the mouse and interact with my artwork to enjoy a more playful and immersive experience. 
 
@@ -40,7 +40,7 @@ I felt overwhelmed by my first draft because there was too much movement happeni
 
 
 ## 05 - 3D Modeling
-<img src="Screenshot%202569-12-13%20at%2009.12.55.png" width="500">
+<img src="images/Blender_screen.png" width="500">
 I designed and modeled the carousel in Blender, while the remaining objects, such as the bear and frog were created directly in p5.js using 3D primitives and custom functions. This approach allowed me to combine 3D modeling with creative coding within a single interactive artwork.
 
 ## 06 - Libraries 
@@ -108,7 +108,7 @@ Another challenge was maintaining the composition of the artwork when the browse
 My initial draft contained too many moving elements, which made the composition feel overwhelming. I decided to simplify and minimize the animation and create more negative space to make the overall experience more visually comfortable and enjoyable.
 
 ## 08 - Final Outcome
-<img src="example_project.gif" width="400"> <img src="example_project_2.gif" width="400"> <br>
+<img src="images/example%20project.gif" width="400"> <img src="images/example_project_2.gif" width="400"> <br>
 
 ## 09 - References and Credits
 p5.wrap Library - https://github.com/davepagurek/p5.warp <br>
