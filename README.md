@@ -18,12 +18,10 @@ As the holiday season approaches, I feel that the carousel is one of the iconic 
 ## 04 - Concept Development
 
 ### Initial Sketch
-<img src="images/inspiration.png" width="300"> 
-1st Draft: <br>
+<img src="images/Inspiration.png" width="300"> <img src="images/inspiration_2.png" width="300"> <br>
+1st Draft: 
 I want play around with the colorful color pallet with the background that feel like a ball pit or ball house, with lots of balls moving left to right and up and down. create more natural movement and physics. <br>
-
-________________________
-<img src="images/inspiration_2.png" width="300"> 
+-------------------
 2nd Draft: <br>
 I felt overwhelmed by my first draft because there was too much movement happening all around the carousel. Therefore, I tried to change the idea to The Frog Prince, then minimize the number of visual elements and create more negative space to make the overall composition feel more balanced and easier on the eyes. I also added a music player bar at the bottom center of the canvas, allowing the audience to drag the mouse and interact with my artwork to enjoy a more playful and immersive experience. 
 
