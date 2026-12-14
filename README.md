@@ -11,9 +11,7 @@ For this project, I want to create a colorful carousel card. Instead of using ho
 [Click here to see my carousel 🎠 ](https://editor.p5js.org/Bee-bs/sketches/06YVJ3WkV)
 
 ## 03 - Inspiration
-As the holiday season approaches, I feel that the carousel is one of the iconic symbols of holidays and carnivals, bringing a sense of joy, nostalgia, and playfulness. I wanted to create something memorable that not only captures the festive atmosphere but also reflects my artistic identity and personal style. The carousel begins as a silent, lonely world, motionless at first. But once the viewer interacts with it, it gradually comes to life.<br>
-
-“The carousel only comes alive through human interaction.”
+As the holiday season approaches, I feel that the carousel is one of the iconic symbols of holidays and carnivals, bringing a sense of joy, nostalgia, and playfulness. I wanted to create something memorable that not only captures the festive atmosphere but also reflects my artistic identity and personal style. The carousel begins as a silent, motionless at first. But once the viewer interacts with it, it gradually comes to life. The carousel only comes alive through human interaction. <br>
 
 ## 04 - Concept Development
 
@@ -37,8 +35,8 @@ I felt overwhelmed by my first draft because there was too much movement happeni
 
 
 ## 05 - 3D Modeling
-<img src="images/Blender_screen.png" width="500">
-I designed and modeled the carousel in Blender, while the remaining objects, such as the bear and frog were created directly in p5.js using 3D primitives and custom functions. This approach allowed me to combine 3D modeling with creative coding within a single interactive artwork.
+<img src="images/Blender_screen.png" width="500"> <img src="images/Blender_screen_2.png" width="500">
+I designed and modeled the carousel in Blender, while the remaining objects, such as the bear and frog were created directly in p5.js using 3D primitives and custom functions. 
 
 ## 06 - Libraries 
 ### p5.wrap
@@ -98,7 +96,7 @@ function drawEyes(x, y) {
 ```
 ## 07 - Technical Challenges
 ### Integrating 3D Models into p5.js
-One of the technical challenges I encountered was importing colored 3D models from Blender into p5.js. Although I had already applied colors to the models in Blender, the original colors did not appear when I imported them into p5.js. Instead, the models appeared completely gray. To solve this problem, I separated the 3D model into multiple parts and imported them individually into p5.js. I then used the fill() function to apply colors to each part and recreate my original color palette to control over the visual appearance of the carousel.
+One of the technical challenges I encountered was importing colored 3D models from Blender into p5.js. Although I had already applied colors to the models in Blender, the original colors did not appear when I imported them into p5.js. Instead, the models appeared completely gray. To solve this problem, I separated the 3D model into multiple parts and imported them individually into p5.js. I then used the `fill()` function to apply colors to each part and recreate my original color palette to control over the visual appearance of the carousel.
 ### Responsive Canvas
 Another challenge was maintaining the composition of the artwork when the browser window was resized. Some objects changed their positions unexpectedly, so I had to adjust their coordinates according to the canvas size.
 ### Balancing Animation and Visual Design
