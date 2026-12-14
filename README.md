@@ -35,7 +35,7 @@ I felt overwhelmed by my first draft because there was too much movement happeni
 
 
 ## 05 - 3D Modeling
-<img src="images/Blender_screen.png" width="500"> <img src="images/Blender_screen_2.png" width="500">
+<img src="images/Blender_screen.png" width="500"> <img src="images/Blender_screen_2.png" width="500"><br>
 I designed and modeled the carousel in Blender, while the remaining objects, such as the bear and frog were created directly in p5.js using 3D primitives and custom functions. 
 
 ## 06 - Libraries 
